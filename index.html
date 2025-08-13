@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TechParts — Loja de Peças de Computador</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1 class="logo">Tech<span>Parts</span></h1>
+      <nav class="nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#processadores">Processadores</a>
+        <a href="#placas">Placas de Vídeo</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button id="open-cart" class="cart-btn" aria-label="Abrir carrinho">
+        🛒 <span id="cart-count" class="badge" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <h2>Monte seu PC dos sonhos</h2>
+        <p>Processadores e placas de vídeo de alta performance — qualidade, preço justo e envio rápido.</p>
+        <a href="#processadores" class="cta">Ver produtos</a>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="sobre">
+      <div class="container no-snap-hint">
+        <div class="sobre-grid">
+          <figure class="sobre-img">
+            <img src="https://lh3.googleusercontent.com/proxy/87jsEnk2sxgji8lSHt7GDz7PG8l0KlYtG4QqdAVxOyOv6oIYBBvtvyxEwY6DXBcVEu2R5r7iVSv0guW-t14URtSj7dXgLYTvkrtm" alt="Foto da loja TechParts">
+          </figure>
+          <div class="sobre-texto">
+            <h3>Sobre a loja</h3>
+            <p>A <strong>TechParts</strong> nasceu para simplificar a vida de quem monta, faz upgrade ou mantém o PC em alto desempenho.</p>
+            <ul class="bullets">
+              <li>Garantia de 1 ano em todos os produtos</li>
+              <li>Envio para todo o Brasil</li>
+              <li>Atendimento técnico especializado</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESSADORES -->
+    <section id="processadores" class="produtos">
+      <div class="container no-snap-hint">
+        <header class="section-head">
+          <h3>Processadores</h3>
+        </header>
+        <div class="grid-4 fix-cols">
+          <article class="card" data-name="Ryzen 5 5600" data-price="999.90">
+            <img class="card-img" src="https://images.kabum.com.br/produtos/fotos/320798/processador-amd-ryzen-5-5600-cache-35mb-3-7ghz-4-4ghz-max-turbo-am4-100-100000927box_1647636743_gg.jpg" alt="">
+            <div class="card-body">
+              <h4>Ryzen 5 5600</h4>
+              <p>6 núcleos, 12 threads, clock 3.5GHz.</p>
+              <div class="card-bottom">
+                <span class="price">R$ 999,90</span>
+                <button class="btn add-cart">Adicionar</button>
+              </div>
+            </div>
+          </article>
+          <article class="card" data-name="Ryzen 7 5800X" data-price="1699.90">
+            <img class="card-img" src="https://m.media-amazon.com/images/I/51smqWKarCL.jpg" alt="">
+            <div class="card-body">
+              <h4>Ryzen 7 5800X</h4>
+              <p>8 núcleos, 16 threads, clock 3.8GHz.</p>
+              <div class="card-bottom">
+                <span class="price">R$ 1.699,90</span>
+                <button class="btn add-cart">Adicionar</button>
+              </div>
+            </div>
+          </article>
+          <article class="card" data-name="Intel i5-12400F" data-price="1099.90">
+            <img class="card-img" src="https://images.kabum.com.br/produtos/fotos/283718/processador-intel-core-i5-12400f-cache-xmb-xghz-xghz-max-turbo-lga-1700-bx8071512400f_1640094444_g.jpg" alt="">
+            <div class="card-body">
+              <h4>Intel Core i5-12400F</h4>
+              <p>6 núcleos, 12 threads, 4.4GHz turbo.</p>
+              <div class="card-bottom">
+                <span class="price">R$ 1.099,90</span>
+                <button class="btn add-cart">Adicionar</button>
+              </div>
+            </div>
+          </article>
+          <article class="card" data-name="Intel i7-12700K" data-price="2499.90">
+            <img class="card-img" src="https://images.kabum.com.br/produtos/fotos/241048/processador-intel-core-i7-12700k-cache-25mb-3-6ghz-5-0ghz-max-turbo-lga-1700-bx8071512700k_1634830260_g.jpg" alt="">
+            <div class="card-body">
+              <h4>Intel Core i7-12700K</h4>
+              <p>12 núcleos híbridos, alta performance.</p>
+              <div class="card-bottom">
+                <span class="price">R$ 2.499,90</span>
+                <button class="btn add-cart">Adicionar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLACAS DE VÍDEO -->
+    <section id="placas" class="produtos">
+      <div class="container no-snap-hint">
+        <header class="section-head">
+          <h3>Placas de Vídeo</h3>
+        </header>
+        <div class="grid-4 fix-cols">
+          <article class="card" data-name="RTX 4060" data-price="2399.90">
+            <img class="card-img" src="data:image/jpeg;base64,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" alt="">
+            <div class="card-body">
+              <h4>GeForce RTX 4060</h4>
+              <p>DLSS 3, ray tracing, ótima para 1080p.</p>
+              <div class="card-bottom">
+                <span class="price">R$ 2.399,90</span>
+                <button class="btn add-cart">Adicionar</button>
+              </div>
+            </div>
+          </article>
+          <article class="card" data-name="RTX 4070" data-price="3799.90">
+            <img class="card-img" src="https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/oficinadosbits/media/uploads/produtos/foto/xilepumn/file.png" alt="">
+            <div class="card-body">
+              <h4>GeForce RTX 4070</h4>
+              <p>Performance para 1440p com alto FPS.</p>
+              <div class="card-bottom">
+                <span class="price">R$ 3.799,90</span>
+                <button class="btn add-cart">Adicionar</button>
+              </div>
+            </div>
+          </article>
+          <article class="card" data-name="RX 6600" data-price="1299.90">
+            <img class="card-img" src="https://http2.mlstatic.com/D_NQ_NP_896515-MLU78175827697_082024-O.webp" alt="">
+            <div class="card-body">
+              <h4>Radeon RX 6600</h4>
+              <p>Excelente custo-benefício para 1080p.</p>
+              <div class="card-bottom">
+                <span class="price">R$ 1.299,90</span>
+                <button class="btn add-cart">Adicionar</button>
+              </div>
+            </div>
+          </article>
+          <article class="card" data-name="RX 6800" data-price="2899.90">
+            <img class="card-img" src="https://m.media-amazon.com/images/I/81ReRd8MrSL.jpg" alt="">
+            <div class="card-body">
+              <h4>Radeon RX 6800</h4>
+              <p>Alta performance para 1440p/4K.</p>
+              <div class="card-bottom">
+                <span class="price">R$ 2.899,90</span>
+                <button class="btn add-cart">Adicionar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Carrinho lateral -->
+  <aside id="cart-panel" class="cart-panel">
+    <div class="cart-header">
+      <h3>Meu Carrinho</h3>
+      <button id="close-cart" class="btn-close">✖</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="total">Total: R$ <span id="cart-total">0,00</span></div>
+      <button id="checkout" class="btn btn-checkout">Finalizar Pedido</button>
+    </div>
+  </aside>
+  <div id="cart-overlay" class="cart-overlay"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <small>© 2025 TechParts. Todos os direitos reservados.</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
